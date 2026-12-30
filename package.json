@@ -26,5 +26,8 @@
     "pg": "^8.23.1",
     "ts-fsrs": "^5.4.2",
     "zod": "^4.4.2"
+  },
+  "overrides": {
+    "@hono/node-server": "2.1.13"
   }
 }
